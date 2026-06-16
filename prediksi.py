@@ -219,3 +219,12 @@ print("\n===== HASIL PREDIKSI DATA BARU =====")
 print("Prediksi Tingkat Kepuasan (Regresi Linear) :", pred_lr[0])
 
 print("Prediksi Tingkat Kepuasan (SVM) :", pred_svr[0])
+
+import matplotlib.pyplot as plt
+
+plt.figure(figsize=(8,5))
+plt.plot(y_test.values, label='Data Asli')
+plt.plot(y_pred_lr, label='Prediksi Regresi Linear')
+plt.legend()
+plt.title('Perbandingan Data Asli dan Prediksi')
+plt.show()
